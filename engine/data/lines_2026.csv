@@ -2,6 +2,8 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401856835,UCF,39,BYU,31,DraftKings,7.5
 401856835,UCF,39,BYU,31,Bovada,7.5
 401866669,Yale,23,Rhode Island,41,DraftKings,-12.5
+401874049,New Mexico,30,North Dakota State,27,Bovada,-9.5
+401874049,New Mexico,30,North Dakota State,27,DraftKings,-9.5
 401867920,Robert Morris,15,New Haven,26,DraftKings,-9.5
 401856729,Kentucky,34,Vanderbilt,17,DraftKings,-9.5
 401856729,Kentucky,34,Vanderbilt,17,Bovada,-10.5
@@ -19,6 +21,8 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401866664,Maine,14,Bryant,17,DraftKings,-1.5
 401866663,Sacred Heart,35,Hampton,21,DraftKings,-14.5
 401867830,Cornell,48,Lehigh,38,DraftKings,11.5
+401862844,Army,,Navy,,Bovada,-1
+401862844,Army,,Navy,,DraftKings,-1.5
 401856731,South Carolina,27,Tennessee,24,DraftKings,-2.5
 401856731,South Carolina,27,Tennessee,24,Bovada,-2.5
 401858274,Miami,52,Pittsburgh,23,DraftKings,-20.5
@@ -139,7 +143,6 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401858249,Clemson,13,Miami,41,Bovada,15.5
 401856704,Tennessee,17,Texas,20,DraftKings,5.5
 401856704,Tennessee,17,Texas,20,Bovada,5.5
-401862844,Army,,Navy,,DraftKings,-1.5
 401868181,Eastern Illinois,13,Lindenwood,20,DraftKings,-1.5
 401858485,Penn State,23,USC,31,DraftKings,1.5
 401858485,Penn State,23,USC,31,Bovada,-1
@@ -2246,8 +2249,6 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401866466,Kent State,3,Miami (OH),20,DraftKings,9.5
 401858314,Syracuse,17,Notre Dame,52,DraftKings,24.5
 401858314,Syracuse,17,Notre Dame,52,Bovada,24.5
-401858318,Miami,,Wake Forest,,DraftKings,-3
-401858318,Miami,,Wake Forest,,Bovada,-3
 401868178,Eastern Illinois,20,Charleston Southern,17,DraftKings,-1.5
 401868117,Montana State,42,Montana,16,DraftKings,-9.5
 401867864,South Dakota State,52,Indiana State,13,DraftKings,-35.5
@@ -2280,6 +2281,8 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401867906,Central Connecticut,17,Duquesne,24,DraftKings,-7
 401866695,Stony Brook,20,Hampton,10,DraftKings,-23.5
 401866700,Merrimack,10,Sacred Heart,35,DraftKings,-3
+401869542,Boise State,28,San Diego State,17,DraftKings,-17.5
+401869542,Boise State,28,San Diego State,17,Bovada,-17.5
 401868304,Mississippi Valley State,19,Alabama A&M,51,DraftKings,21
 401868039,Richmond,17,William & Mary,16,DraftKings,-7
 401868352,Mercer,28,East Tennessee State,25,DraftKings,-6.5
@@ -2301,8 +2304,8 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401856760,Georgia,63,Georgia Tech,0,DraftKings,-37.5
 401856760,Georgia,63,Georgia Tech,0,Bovada,-37.5
 401868021,Villanova,34,Georgetown,13,DraftKings,-18.5
-401869542,Boise State,,San Diego State,,DraftKings,-17.5
-401869542,Boise State,,San Diego State,,Bovada,-17.5
+401858318,Miami,31,Wake Forest,34,DraftKings,-3
+401858318,Miami,31,Wake Forest,34,Bovada,-3
 401858536,Iowa,31,Nebraska,7,DraftKings,-3.5
 401858536,Iowa,31,Nebraska,7,Bovada,-3.5
 401868244,West Georgia,16,West Florida,24,DraftKings,9.5
@@ -2418,46 +2421,44 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401864547,Hawai'i,16,Sacramento State,13,Bovada,-13.5
 401858316,Stanford,35,SMU,34,Bovada,7
 401858316,Stanford,35,SMU,34,DraftKings,7
-401869532,UTSA,,North Texas,,DraftKings,-6.5
-401869532,UTSA,,North Texas,,Bovada,-6
+401869535,Liberty,17,Jacksonville State,20,Bovada,-12
+401869535,Liberty,17,Jacksonville State,20,DraftKings,-13.5
 401934099,Weber State,48,Western Illinois,10,DraftKings,-3
-401869545,Georgia,,Texas,,DraftKings,-8.5
-401869545,Georgia,,Texas,,Bovada,-8
 401934101,Northern Arizona,49,Long Island University,16,DraftKings,-24.5
 401868957,Southern,31,Grambling,29,DraftKings,-2.5
-401869535,Liberty,,Jacksonville State,,DraftKings,-13.5
-401869535,Liberty,,Jacksonville State,,Bovada,-13
-401869533,Utah,,Texas Tech,,DraftKings,-2.5
-401869533,Utah,,Texas Tech,,Bovada,-2.5
+401869545,Georgia,34,Texas,17,DraftKings,-7.5
+401869545,Georgia,34,Texas,17,Bovada,-7.5
 401934097,Lehigh,17,UAlbany,14,DraftKings,-5.5
 401860929,Washington State,20,San Diego State,14,DraftKings,-3.5
 401860929,Washington State,20,San Diego State,14,Bovada,-3.5
 401934095,Monmouth,34,Harvard,41,Bovada,3.5
 401934095,Monmouth,34,Harvard,41,DraftKings,3.5
 401934098,Austin Peay,37,Illinois State,30,DraftKings,-3
+401869533,Utah,34,Texas Tech,33,DraftKings,-1.5
+401869533,Utah,34,Texas Tech,33,Bovada,-1
+401869532,UTSA,39,North Texas,38,DraftKings,-4.5
+401869532,UTSA,39,North Texas,38,Bovada,-4.5
 401869141,McNeese,17,Lamar,19,DraftKings,14
 401860926,Colorado State,28,Boise State,49,DraftKings,21.5
 401860926,Colorado State,28,Boise State,49,Bovada,21.5
 401864548,UNLV,34,Nevada,14,DraftKings,-3.5
 401864548,UNLV,34,Nevada,14,Bovada,-3.5
+401869546,Georgia Southern,41,Louisiana Tech,17,Bovada,-3.5
+401869546,Georgia Southern,41,Louisiana Tech,17,DraftKings,-3.5
 401868100,Idaho State,19,Idaho,5,DraftKings,-3
 401934096,North Dakota,41,Idaho State,38,DraftKings,-12.5
-401869546,Georgia Southern,,Louisiana Tech,,Bovada,-3
-401869546,Georgia Southern,,Louisiana Tech,,DraftKings,-3
-401869536,Buffalo,,Toledo,,Bovada,7.5
-401869536,Buffalo,,Toledo,,DraftKings,7.5
+401869536,Buffalo,16,Toledo,17,Bovada,8
+401869536,Buffalo,16,Toledo,17,DraftKings,8.5
+401869534,Indiana,31,UCLA,21,Bovada,-14
+401869534,Indiana,31,UCLA,21,DraftKings,-14
 401934100,Tennessee Tech,31,Dayton,13,DraftKings,-23.5
 401934102,Montana,48,Incarnate Word,32,DraftKings,-7.5
-401869534,Indiana,,UCLA,,Bovada,14
-401869534,Indiana,,UCLA,,DraftKings,-14
-401934104,Mercer,,North Dakota,,DraftKings,7
-401874049,New Mexico,,North Dakota State,,DraftKings,-7
-401874049,New Mexico,,North Dakota State,,Bovada,-7
-401934110,Youngstown State,,Tennessee Tech,,DraftKings,-11.5
-401934108,Lamar,,Austin Peay,,DraftKings,1.5
-401934107,South Dakota State,,Weber State,,DraftKings,-20.5
-401934106,Tarleton State,,Montana,,DraftKings,-7
-401934103,South Dakota,,Northern Arizona,,DraftKings,-7.5
-401934105,Montana State,,Harvard,,DraftKings,-18.5
-401934109,Stephen F. Austin,,Lehigh,,DraftKings,-15.5
-401872642,Prairie View A&M,,Alabama A&M,,DraftKings,-1.5
+401934104,Mercer,55,North Dakota,14,DraftKings,6.5
+401934108,Lamar,37,Austin Peay,43,DraftKings,1.5
+401934110,Youngstown State,38,Tennessee Tech,35,DraftKings,-12.5
+401934103,South Dakota,35,Northern Arizona,28,DraftKings,-7.5
+401934106,Tarleton State,49,Montana,14,DraftKings,-7
+401934107,South Dakota State,62,Weber State,27,DraftKings,-20.5
+401934105,Montana State,48,Harvard,19,DraftKings,-20.5
+401934109,Stephen F. Austin,52,Lehigh,7,DraftKings,-17.5
+401872642,Prairie View A&M,59,Alabama A&M,57,DraftKings,-1.5
