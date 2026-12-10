@@ -21,8 +21,8 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401866664,Maine,14,Bryant,17,DraftKings,-1.5
 401866663,Sacred Heart,35,Hampton,21,DraftKings,-14.5
 401867830,Cornell,48,Lehigh,38,DraftKings,11.5
-401862844,Army,,Navy,,Bovada,-1
-401862844,Army,,Navy,,DraftKings,-1.5
+401862844,Army,,Navy,,Bovada,2.5
+401862844,Army,,Navy,,DraftKings,2.5
 401856731,South Carolina,27,Tennessee,24,DraftKings,-2.5
 401856731,South Carolina,27,Tennessee,24,Bovada,-2.5
 401858274,Miami,52,Pittsburgh,23,DraftKings,-20.5
@@ -543,6 +543,10 @@ Id,HomeTeam,HomeScore,AwayTeam,AwayScore,LineProvider,Spread
 401862812,North Texas,48,Florida Atlantic,41,DraftKings,-15.5
 401862812,North Texas,48,Florida Atlantic,41,Bovada,-15.5
 401868944,Bethune-Cookman,24,Jackson State,21,DraftKings,8.5
+401934114,Stephen F. Austin,,Austin Peay,,DraftKings,-9.5
+401934112,South Dakota State,,Youngstown State,,DraftKings,-13.5
+401934111,Montana State,,Mercer,,DraftKings,-15.5
+401934113,Tarleton State,,South Dakota,,DraftKings,-7.5
 401856769,Kansas,51,Long Island University,6,Bovada,-42
 401856769,Kansas,51,Long Island University,6,DraftKings,-44.5
 401856733,Arkansas,10,Missouri,34,DraftKings,10.5
